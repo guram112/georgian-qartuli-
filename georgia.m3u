@@ -1,0 +1,43 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="1TV.ge" tvg-name="GPB 1TV" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="Georgia",GPB 1TV
+https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
+#EXTINF:-1 tvg-id="2TV.ge" tvg-name="GPB 2TV" tvg-logo="https://i.imgur.com/FJBL6zI.png" group-title="Georgia",GPB 2TV
+https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
+#EXTINF:-1 tvg-id="ImediTV.ge" tvg-name="Imedi TV" tvg-logo="https://i.imgur.com/94hNyxZ.png" group-title="Georgia",Imedi TV
+https://tv.cdn.xsg.ge/imedihd/index.m3u8
+#EXTINF:-1 tvg-id="Formula.ge" tvg-name="Formula" tvg-logo="https://i.imgur.com/fsqBn8G.png" group-title="Georgia",Formula
+https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
+#EXTINF:-1 tvg-id="Rustavi2.ge" tvg-name="Rustavi 2" tvg-logo="https://i.imgur.com/rPqd1Cx.png" group-title="Georgia",Rustavi 2
+https://live8.mar.tv/1/4rd/index.m3u8
+#EXTINF:-1 tvg-id="Maestro.ge" tvg-name="Maestro TV" tvg-logo="https://i.imgur.com/nUz1VRv.png" group-title="Georgia",Maestro TV
+https://live4.mar.tv/220436ab0f53d3a1dff73fb59b70572e6118bb6938996c96c7b2565120c10949/352m/index.m3u8
+#EXTINF:-1 tvg-id="KavkasiaTV.ge" tvg-name="Kavkasia TV" tvg-logo="https://i.imgur.com/Z5b7w7K.png" group-title="Georgia",Kavkasia TV
+https://live2.mar.tv/220436ab0f53d3a1dff73fb59b70572e6118bb6938996c96c7b2565120c10949/6e/index.m3u8
+#EXTINF:-1 tvg-id="AMTV2" tvg-name="AMTV 2" group-title="Armenia",AMTV 2
+https://amtv.tulixcdn.com/amtv2/am2abr/index.m3u8
+#EXTINF:-1 tvg-id="Russia1.ru" tvg-name="Россия 1" tvg-logo="https://uut-telecom.ru/wp-content/uploads/2021/12/rossiya-1-hd.png" group-title="Russia",Россия 1
+https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
+#EXTINF:-1 tvg-id="Zvezda.ru" tvg-name="Звезда" tvg-logo="https://i.imgur.com/4PAcpfM.png" group-title="Russia",Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:-1 tvg-id="TVCentr.ru" tvg-name="ТВЦ" tvg-logo="https://i.imgur.com/tsCOnBW.png" group-title="Russia",ТВЦ
+https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Mir.ru" tvg-name="МИР" tvg-logo="https://i.imgur.com/AqWaJT8.png" group-title="Russia",МИР
+https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1 tvg-id="Spas.ru" tvg-name="СПАС" tvg-logo="https://i.imgur.com/yY39nMg.png" group-title="Russia",СПАС
+https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
+#EXTINF:-1 tvg-id="Channel8.ru" tvg-name="8 канал" tvg-logo="https://i.imgur.com/nUSx1jF.png" group-title="Russia",8 канал
+https://v4.proofix.ru/8tv-russia/index.m3u8
+#EXTINF:-1 tvg-id="TVBRICSRussian.ru" tvg-name="TV BRICS" tvg-logo="https://i.imgur.com/vLpm8tN.png" group-title="Russia",TV BRICS
+https://rusbrics.mediacdn.ru/cdn/brics/russian/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="НТВ" tvg-logo="https://real.su/wp-content/uploads/2019/12/%D0%9D%D0%A2%D0%92_HD-20220826-123641.png" group-title="Russia",НТВ
+https://cdn.ntv.ru/ntv-msk_hd/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="НТВ +1" tvg-logo="https://real.su/wp-content/uploads/2019/12/%D0%9D%D0%A2%D0%92_HD-20220826-123641.png" group-title="Russia",НТВ +1
+https://cdn.ntv.ru/ntv1/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="НТВ +2" tvg-logo="https://real.su/wp-content/uploads/2019/12/%D0%9D%D0%A2%D0%92_HD-20220826-123641.png" group-title="Russia",НТВ +2
+https://cdn.ntv.ru/ntv2/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="НТВ +4" tvg-logo="https://real.su/wp-content/uploads/2019/12/%D0%9D%D0%A2%D0%92_HD-20220826-123641.png" group-title="Russia",НТВ +4
+https://cdn.ntv.ru/ntv4/index.m3u8
+#EXTINF:-1 tvg-id="NTV.ru" tvg-name="НТВ +7" tvg-logo="https://real.su/wp-content/uploads/2019/12/%D0%9D%D0%A2%D0%92_HD-20220826-123641.png" group-title="Russia",НТВ +7
+https://cdn.ntv.ru/ntv7/index.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru" tvg-name="Первый канал" tvg-logo="https://uut-telecom.ru/wp-content/uploads/2021/12/pervyj-hd.png" group-title="Russia",Первый
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
